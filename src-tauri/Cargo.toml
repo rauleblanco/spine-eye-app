@@ -26,5 +26,5 @@ log = "0.4"
 tauri = { version = "2.12.2", features = ["tray-icon", "image-png"] }
 tauri-plugin-notification = "2.7.0"
 notify-rust = "4"
-tauri-plugin-updater = "2.14.0"
+tauri-plugin-updater = { version = "2.14.0", default-features = false, features = ["rustls-tls", "system-proxy"] }
 tauri-plugin-process = "2.4.0"
